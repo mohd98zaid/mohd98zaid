@@ -125,6 +125,35 @@
 
 ---
 
+### 🗂️ All Repositories
+
+<p align="center">
+  <a href="https://github.com/mohd98zaid/mohd98zaid"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=mohd98zaid&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="mohd98zaid"/></a>
+  <a href="https://github.com/mohd98zaid/DataHunt-Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=DataHunt-Agent&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="DataHunt-Agent"/></a>
+  <a href="https://github.com/mohd98zaid/RepoPilot---AI-Developer-OS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=RepoPilot---AI-Developer-OS&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="RepoPilot"/></a>
+  <a href="https://github.com/mohd98zaid/3D-Portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=3D-Portfolio&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="3D-Portfolio"/></a>
+  <a href="https://github.com/mohd98zaid/HEDGE-OS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=HEDGE-OS&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="HEDGE-OS"/></a>
+  <a href="https://github.com/mohd98zaid/CardWise_AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=CardWise_AI&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="CardWise_AI"/></a>
+  <a href="https://github.com/mohd98zaid/Job-Pilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=Job-Pilot&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="Job-Pilot"/></a>
+  <a href="https://github.com/mohd98zaid/FileForge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=FileForge&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="FileForge"/></a>
+  <a href="https://github.com/mohd98zaid/QuantDSS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=QuantDSS&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="QuantDSS"/></a>
+  <a href="https://github.com/mohd98zaid/chrome-autofill-extension-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=chrome-autofill-extension-ai&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="chrome-autofill-extension-ai"/></a>
+  <a href="https://github.com/mohd98zaid/StreamFlow-Pro---Advanced-Video-Audio-Downloader"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=StreamFlow-Pro---Advanced-Video-Audio-Downloader&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="StreamFlow-Pro"/></a>
+  <a href="https://github.com/mohd98zaid/ai-trading-assistant-development"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=ai-trading-assistant-development&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="ai-trading-assistant"/></a>
+  <a href="https://github.com/mohd98zaid/gamilo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=gamilo&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="gamilo"/></a>
+  <a href="https://github.com/mohd98zaid/YT-Z"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=YT-Z&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="YT-Z"/></a>
+  <a href="https://github.com/mohd98zaid/RepairDesk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=RepairDesk&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="RepairDesk"/></a>
+  <a href="https://github.com/mohd98zaid/BOKURA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=BOKURA&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="BOKURA"/></a>
+  <a href="https://github.com/mohd98zaid/QuoteXtract"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=QuoteXtract&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="QuoteXtract"/></a>
+  <a href="https://github.com/mohd98zaid/interview_prep"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mohd98zaid&repo=interview_prep&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="interview_prep"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mohd98zaid?tab=repositories"><img src="https://img.shields.io/badge/View_All_Repositories_→-181717?style=for-the-badge&logo=github&logoColor=white" alt="View All"/></a>
+</p>
+
+---
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mohd98zaid&color=58a6ff&style=flat-square&label=Profile+Views" alt="Profile Views"/>
 </p>
