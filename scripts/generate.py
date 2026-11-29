@@ -1,281 +1,49 @@
 from pathlib import Path
 from html import escape
-import json
-import urllib.request
-import os
+from collections import Counter
 from datetime import datetime, timezone
-
-ROOT = Path(__file__).resolve().parents[1] / "assets"
+import json, os, sys, urllib.request
+ROOT=Path(__file__).resolve().parents[1]/'assets'
 ROOT.mkdir(exist_ok=True)
-
-
-def svg(name, h, body):
-    (ROOT / f"{name}.svg").write_text(
-        f'<svg xmlns="http://www.w3.org/2000/svg" '
-        f'width="900" height="{h}" '
-        f'viewBox="0 0 900 {h}" role="img">'
-        f'<title>{name}</title>'
-        f'<rect width="900" height="{h}" '
-        f'rx="18" fill="#080d16"/>'
-        f'<rect x="1" y="1" width="898" '
-        f'height="{h-2}" rx="17" '
-        f'fill="none" stroke="#334155"/>'
-        f'{body}</svg>'
-    )
-
-
-def t(x, y, s, size=20, color="#e2e8f0", weight=400):
-    return (
-        f'<text x="{x}" y="{y}" '
-        f'font-family="Arial,sans-serif" '
-        f'font-size="{size}" '
-        f'font-weight="{weight}" '
-        f'fill="{color}">'
-        f'{escape(str(s))}</text>'
-    )
-
-
-def card(x, y, w, h):
-    return (
-        f'<rect x="{x}" y="{y}" '
-        f'width="{w}" height="{h}" '
-        f'rx="12" fill="#101c2c" '
-        f'stroke="#263b50"/>'
-    )
-
-
-def static():
-
-    # ==========================================
-    # HERO BANNER
-    # ==========================================
-
-    grid = "".join(
-        f'<path d="M{x} 0V240" '
-        f'stroke="#1c3044" opacity=".4"/>'
-        for x in range(30, 900, 30)
-    )
-
-    svg(
-        "hero",
-        240,
-        grid
-        + t(
-            35, 43,
-            "AI ENGINEER OS  /  PROFILE",
-            15, "#42d8ed", 700
-        )
-        + t(
-            35, 105,
-            "Mohammad Zaid",
-            48, weight=700
-        )
-        + t(
-            35, 147,
-            "GenAI Architect & AI Engineer",
-            26, "#42d8ed"
-        )
-        + t(
-            35, 185,
-            "Reliable agents. Scalable systems. Measurable impact.",
-            20
-        )
-        + t(
-            35, 218,
-            "AGENTIC AI  /  RAG  /  CLOUD  /  LLMOPS",
-            13, "#94a3b8"
-        )
-    )
-
-    # ==========================================
-    # PROFESSIONAL IMPACT
-    # ==========================================
-
-    svg(
-        "impact",
-        125,
-        "".join(
-            card(x, 12, 280, 101)
-            + t(x + 18, 59, v, 34, "#42d8ed", 700)
-            + t(x + 18, 88, l, 15)
-            for x, v, l in [
-                (15, "5.7+", "Years of experience"),
-                (310, "60%", "Documentation overhead reduction"),
-                (605, "80%+", "Design system compliance"),
-            ]
-        )
-    )
-
-    # ==========================================
-    # ENGINEERING EXPERTISE
-    # ==========================================
-
-    svg(
-        "expertise",
-        220,
-        "".join(
-            card(x, y, 425, 90)
-            + t(x + 20, y + 35, a, 23, "#42d8ed", 700)
-            + t(x + 20, y + 65, b, 17)
-            for x, y, a, b in [
-                (
-                    15, 15,
-                    "Generative AI",
-                    "LLMs / RAG / fine-tuning"
-                ),
-                (
-                    460, 15,
-                    "Agentic systems",
-                    "LangGraph / CrewAI / MCP"
-                ),
-                (
-                    15, 115,
-                    "Cloud & LLMOps",
-                    "Azure / AWS / GCP"
-                ),
-                (
-                    460, 115,
-                    "AI infrastructure",
-                    "Python / FastAPI / Docker"
-                ),
-            ]
-        )
-    )
-
-    # ==========================================
-    # AI ARCHITECTURE
-    # ==========================================
-
-    svg(
-        "architecture",
-        175,
-        t(
-            20, 32,
-            "REFERENCE DESIGN  /  SAFE AUTOMATION",
-            15, "#42d8ed", 700
-        )
-        + "".join(
-            card(x, 53, 160, 68)
-            + t(x + 10, 80, a, 17, weight=700)
-            + t(x + 10, 103, b, 13, "#94a3b8")
-            for x, a, b in [
-                (15, "Intent", "Input & context"),
-                (192, "Reasoning", "LLM + retrieval"),
-                (369, "Policy", "Risk & validation"),
-                (546, "Execution", "Authorized tools"),
-                (723, "Evaluation", "Audit & feedback"),
-            ]
-        )
-        + "".join(
-            t(x, 93, "›", 24, "#42d8ed")
-            for x in [178, 355, 532, 709]
-        )
-        + t(
-            20, 151,
-            "Human approval for high-risk actions  /  "
-            "bounded loops  /  observability",
-            16
-        )
-    )
-
-
-# ==============================================
-# LIVE GITHUB ANALYTICS
-# ==============================================
-
-def analytics():
-
-    repos = []
-    page = 1
-
-    while True:
-
-        req = urllib.request.Request(
-            f"https://api.github.com/users/"
-            f"mohd98zaid/repos?per_page=100&page={page}",
-            headers={
-                "Accept": "application/vnd.github+json",
-                "User-Agent": "profile-dashboard",
-                **(
-                    {
-                        "Authorization":
-                            "Bearer " + os.environ["GITHUB_TOKEN"]
-                    }
-                    if os.getenv("GITHUB_TOKEN")
-                    else {}
-                ),
-            },
-        )
-
-        with urllib.request.urlopen(req, timeout=30) as response:
-            batch = json.load(response)
-
-        repos.extend(batch)
-
-        if len(batch) < 100:
-            break
-
-        page += 1
-
-    # Exclude private and forked repositories.
-
-    repos = [
-        r for r in repos
-        if not r["private"] and not r["fork"]
-    ]
-
-    svg(
-        "analytics",
-        150,
-        "".join(
-            card(x, 12, 280, 100)
-            + t(x + 18, 58, v, 32, "#42d8ed", 700)
-            + t(x + 18, 87, l, 16)
-            for x, v, l in [
-                (
-                    15,
-                    len(repos),
-                    "Public original repositories"
-                ),
-                (
-                    310,
-                    sum(r["stargazers_count"] for r in repos),
-                    "Stars on original repositories"
-                ),
-                (
-                    605,
-                    sum(r["forks_count"] for r in repos),
-                    "Forks of original repositories"
-                ),
-            ]
-        )
-        + t(
-            20, 137,
-            "Updated "
-            + datetime.now(timezone.utc).strftime("%Y-%m-%d UTC"),
-            13, "#94a3b8"
-        )
-    )
-
-
-# ==============================================
-# MAIN ENTRY POINT
-# ==============================================
-
-if __name__ == "__main__":
-
-    static()
-
-    if "--static" not in __import__("sys").argv:
-        analytics()
-
-    elif not (ROOT / "analytics.svg").exists():
-        svg(
-            "analytics",
-            90,
-            t(
-                25, 52,
-                "Public analytics will appear after the first workflow run.",
-                22
-            )
-        )
+PROJECTS=[('HEDGE-OS','Trading intelligence','Risk-aware decision workflows'),('DataHunt Agent','Agentic research','Discovery and research orchestration'),('CardWise AI','Financial optimization','Credit card decision support'),('AI Autofill','Browser automation','AI-assisted form completion')]
+THEMES={'dark':('#0b1220','#142034','#e8f1ff','#a8b8cf','#56e1e9','#293d55'),'light':('#f1f5fa','#ffffff','#17283e','#465a73','#007c89','#cbd8e6')}
+def render(theme):
+ bg,surface,fg,muted,accent,border=THEMES[theme]
+ def t(x,y,s,size=20,color=fg,weight=400):
+  return f'<text x="{x}" y="{y}" font-family="system-ui,Arial,sans-serif" font-size="{size}" font-weight="{weight}" fill="{color}">{escape(str(s))}</text>'
+ def card(x,y,w,h):
+  return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="16" fill="{surface}" stroke="{border}"/>'
+ def save(name,h,body):
+  (ROOT/f'{name}-{theme}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="900" height="{h}" viewBox="0 0 900 {h}"><title>{name}</title><rect width="900" height="{h}" rx="20" fill="{bg}"/>{body}</svg>',encoding='utf-8')
+ nodes=[(710,55),(810,90),(690,155),(835,190),(760,120),(850,35)]
+ network=''.join(f'<path d="M760 120 L{x} {y}" stroke="{accent}" opacity=".35"/>' for x,y in nodes)+''.join(f'<circle cx="{x}" cy="{y}" r="6" fill="{accent}"><animate attributeName="opacity" values=".4;1;.4" dur="4s" repeatCount="indefinite"/></circle>' for x,y in nodes)
+ save('hero',240,network+t(32,40,'AI ENGINEER OS  /  02',15,accent,700)+t(32,105,'Mohammad Zaid',48,fg,700)+t(32,148,'GenAI Architect & AI Engineer',26,accent,600)+t(32,188,'Reliable agents. Scalable systems.',23)+t(32,216,'ENGINEERING INTELLIGENCE  /  DELIVERING IMPACT',13,muted))
+ save('impact',135,''.join(card(x,12,280,111)+t(x+18,65,v,38,accent,700)+t(x+18,94,l,15,muted) for x,v,l in [(15,'5.7+','Years of experience'),(310,'60%','Documentation overhead reduction'),(605,'80%+','Design system compliance')]))
+ skills=[('01','Generative AI','LLMs · RAG · Fine-tuning'),('02','Agentic systems','LangGraph · CrewAI · MCP'),('03','Cloud & LLMOps','Azure · AWS · GCP'),('04','AI infrastructure','Python · FastAPI · Docker')]
+ save('expertise',250,''.join(card(x,y,425,110)+t(x+20,y+26,n,13,accent,700)+t(x+20,y+58,a,24,fg,700)+t(x+20,y+85,b,17,muted) for i,(n,a,b) in enumerate(skills) for x,y in [(15+i%2*445,10+i//2*120)]))
+ for i,(a,b,c) in enumerate(PROJECTS):
+  save(f'project-{i}',125,card(10,8,880,109)+t(30,34,f'PROJECT / 0{i+1}',14,accent,700)+t(30,68,a,28,fg,700)+t(30,96,b+'  ·  '+c,19,muted)+t(835,66,'↗',30,accent))
+ save('architecture',300,t(25,34,'REFERENCE ARCHITECTURE / CONTROLLED AGENTIC AI',16,accent,700)+''.join(card(x,y,260,76)+t(x+15,y+30,a,19,fg,700)+t(x+15,y+54,b,15,muted) for x,y,a,b in [(320,50,'Orchestrator','State · planning · routing'),(25,145,'Retrieval agent','Grounded context'),(320,145,'Tool agent','Authorized execution'),(615,145,'Review agent','Policy · evaluation')])+''.join(f'<path d="M450 126 V135 H{x} V145" fill="none" stroke="{accent}" stroke-width="2"/>' for x in [155,450,745])+t(25,260,'Deterministic policy gates  ·  Human approval  ·  Audit trail',20,fg,600)+t(25,282,'Illustrative reference design, not a deployed system diagram.',14,muted))
+ if DATA is None:
+  if not (ROOT/f'analytics-{theme}.svg').exists(): save('analytics',90,t(25,52,'Analytics will appear after the first workflow run.',23))
+ else:
+  repos=DATA; langs=Counter(r['language'] for r in repos if r.get('language')); recent=sorted(repos,key=lambda r:r.get('pushed_at') or '',reverse=True)[:4]
+  body=t(25,35,'PUBLIC ENGINEERING ACTIVITY',16,accent,700)+card(15,50,425,85)+card(460,50,425,85)+t(35,90,len(repos),32,accent,700)+t(35,117,'Original public repositories',16,muted)+t(480,90,len(langs),32,accent,700)+t(480,117,'Primary languages represented',16,muted)+t(25,165,'Primary language by repository count',20,fg,700)
+  for i,(lang,n) in enumerate(langs.most_common(5)):
+   y=190+i*32; body+=t(25,y+15,lang,15)+f'<rect x="190" y="{y}" width="{max(2,250*n/max(langs.values()))}" height="17" rx="5" fill="{accent}"/>'+t(450,y+15,n,15,muted)
+  body+=t(510,165,'Recently pushed repositories',20,fg,700)
+  for i,r in enumerate(recent): body+=t(510,195+i*32,r['name'][:31],16,muted)
+  body+=t(25,375,'Updated '+datetime.now(timezone.utc).strftime('%Y-%m-%d UTC'),13,muted)
+  save('analytics',395,body)
+def fetch():
+ out=[]; page=1
+ while True:
+  headers={'Accept':'application/vnd.github+json','User-Agent':'AI-Engineer-OS'}
+  if os.getenv('GITHUB_TOKEN'): headers['Authorization']='Bearer '+os.environ['GITHUB_TOKEN']
+  req=urllib.request.Request(f'https://api.github.com/users/mohd98zaid/repos?per_page=100&page={page}',headers=headers)
+  with urllib.request.urlopen(req,timeout=30) as res: batch=json.load(res)
+  out.extend(r for r in batch if not r['private'] and not r['fork'])
+  if len(batch)<100:return out
+  page+=1
+DATA=None if '--static' in sys.argv else fetch()
+for theme in THEMES: render(theme)

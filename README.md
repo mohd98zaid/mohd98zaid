@@ -1,32 +1,66 @@
-<div align="center">
-
-![Mohammad Zaid | GenAI Architect and AI Engineer](assets/hero.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Mohammad Zaid, GenAI Architect and AI Engineer" src="assets/hero-dark.svg" width="100%">
+</picture>
 
 [Portfolio](https://mohd98zaid.netlify.app/) · [Repositories](https://github.com/mohd98zaid?tab=repositories)
 
-![Professional impact: 5.7+ years, 60% documentation overhead reduction, 80%+ design system compliance](assets/impact.svg)
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/impact-light.svg">
+  <img alt="5.7+ years experience; 60% documentation overhead reduction; 80%+ design system compliance" src="assets/impact-dark.svg" width="100%">
+</picture>
 
 ## Engineering expertise
 
-I build reliable AI systems across healthcare and financial services, combining probabilistic reasoning with deterministic execution, evaluation and governance.
-
-![Engineering expertise](assets/expertise.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/expertise-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/expertise-light.svg">
+  <img alt="Generative AI, agentic systems, cloud and AI infrastructure" src="assets/expertise-dark.svg" width="100%">
+</picture>
 
 ## Selected projects
 
-| Project | Engineering focus |
-|---|---|
-| [HEDGE-OS](https://github.com/mohd98zaid/HEDGE-OS) | Trading intelligence and risk-aware workflows |
-| [DataHunt Agent](https://github.com/mohd98zaid/DataHunt-Agent) | Agentic research and discovery |
-| [CardWise AI](https://github.com/mohd98zaid/CardWise_AI) | Financial optimization |
-| [AI Autofill](https://github.com/mohd98zaid/chrome-autofill-extension-ai) | Browser automation |
-| [StreamFlow Pro](https://github.com/mohd98zaid/StreamFlow-Pro) | Media processing and desktop tooling |
+<a href="https://github.com/mohd98zaid/HEDGE-OS">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-0-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-0-light.svg">
+  <img alt="HEDGE-OS" src="assets/project-0-dark.svg" width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/mohd98zaid/DataHunt-Agent">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg">
+  <img alt="DataHunt Agent" src="assets/project-1-dark.svg" width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/mohd98zaid/CardWise_AI">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg">
+  <img alt="CardWise AI" src="assets/project-2-dark.svg" width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/mohd98zaid/chrome-autofill-extension-ai">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg">
+  <img alt="AI Autofill" src="assets/project-3-dark.svg" width="100%">
+</picture>
+</a>
 
 ## Architecture philosophy
 
-![Reference AI architecture](assets/architecture.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg">
+  <img alt="Reference multi-agent architecture" src="assets/architecture-dark.svg" width="100%">
+</picture>
 
 ## Technology ecosystem
 
@@ -38,11 +72,15 @@ I build reliable AI systems across healthcare and financial services, combining 
 | Delivery | Python, FastAPI, Docker, CI/CD |
 | Evaluation | RAGAS, DeepEval, LangSmith |
 
-## GitHub analytics
+## Engineering activity
 
-![Public repository analytics](assets/analytics.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/analytics-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/analytics-light.svg">
+  <img alt="Public repository analytics and primary languages" src="assets/analytics-dark.svg" width="100%">
+</picture>
 
-[Explore contribution activity](https://github.com/mohd98zaid#year-list-container)
+[Contribution activity](https://github.com/mohd98zaid#year-list-container)
 
 ---
-<div align="center"><b>Engineering intelligence. Delivering impact.</b></div>
+Engineering intelligence. Delivering impact.
