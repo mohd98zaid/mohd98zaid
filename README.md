@@ -110,7 +110,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohd98zaid&theme=github-compact&hide_border=true&bg_color=0d1117&color=e6edf3&line=58a6ff&point=3fb950&area=true&area_color=58a6ff" width="100%" alt="Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohd98zaid&bg_color=0d1117&color=e6edf3&line=58a6ff&point=3fb950&area=true&area_color=1f6feb&title_color=58a6ff&hide_border=true" width="100%" alt="Contribution Graph"/>
 </p>
 
 ---
