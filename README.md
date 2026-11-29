@@ -1,154 +1,132 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Mohammad Zaid — GenAI Architect & AI Engineer, 5.8+ years at TCS" src="assets/hero-dark.svg" width="100%">
+  <img alt="Mohammad Zaid — GenAI Architect & AI Engineering Lead" src="assets/hero-dark.svg" width="100%">
 </picture>
 
-[Portfolio](https://mohd98zaid.netlify.app/) · [LinkedIn](https://linkedin.com/in/mohd98zaid) · [Repositories](https://github.com/mohd98zaid?tab=repositories) · [mohd98zaid@gmail.com](mailto:mohd98zaid@gmail.com)
+<p align="center">
+  <a href="https://mohd98zaid.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/mohd98zaid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mohd98zaid@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/mohd98zaid?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/></a>
+</p>
 
 ---
 
-## At a glance
-
-Senior **GenAI Architect & AI Engineering Lead** with **5.8+ years at Tata Consultancy Services**, shipping production Generative AI systems across **Healthcare**, **BFSI (Capital Markets)** and **Aviation**. I build **multi-agent systems**, **RAG pipelines**, and **LLM evaluation frameworks** — combining probabilistic reasoning with deterministic execution, evaluation, and governance.
+### 📊 Dashboard
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/impact-light.svg">
-  <img alt="5.8+ years · ~60% doc overhead cut · ~50% analysis time saved · 80%+ design compliance" src="assets/impact-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/metrics-light.svg">
+  <img alt="Impact metrics" src="assets/metrics-dark.svg" width="100%">
 </picture>
 
-## Engineering expertise
+---
+
+### ⚡ Production Agent Systems — Shipped @ TCS
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/expertise-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/expertise-light.svg">
-  <img alt="Generative AI & LLMs, Agentic & Multi-Agent AI, Cloud AI & MLOps, AI Infrastructure" src="assets/expertise-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agents-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/agents-light.svg">
+  <img alt="Agent systems built in production" src="assets/agents-dark.svg" width="100%">
 </picture>
 
-## Professional experience
+---
+
+### 📂 Open Source Projects
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg">
-  <img alt="TCS — GenAI Architect & Team Lead, Healthcare / BFSI / Aviation" src="assets/experience-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+  <img alt="Open source projects" src="assets/projects-dark.svg" width="100%">
 </picture>
 
-### Key highlights at TCS
+<p align="center">
+  <a href="https://github.com/mohd98zaid/RepoPilot"><img src="https://img.shields.io/badge/RepoPilot-58a6ff?style=flat-square&logo=github&logoColor=white" alt="RepoPilot"/></a>
+  <a href="https://github.com/mohd98zaid/DataHunt-Agent"><img src="https://img.shields.io/badge/DataHunt_Agent-3fb950?style=flat-square&logo=github&logoColor=white" alt="DataHunt Agent"/></a>
+  <a href="https://github.com/mohd98zaid/QuantDSS"><img src="https://img.shields.io/badge/QuantDSS-58a6ff?style=flat-square&logo=github&logoColor=white" alt="QuantDSS"/></a>
+  <a href="https://github.com/mohd98zaid/FileForge"><img src="https://img.shields.io/badge/FileForge-3fb950?style=flat-square&logo=github&logoColor=white" alt="FileForge"/></a>
+</p>
 
-- **Multi-agent PR review** (LangGraph) — 3 agents, conditional routing by risk, LLM judge scoring before posting
-- **Legacy Java reverse engineering** — Claude AI + LangChain + RAG + AST parser → ~60% documentation overhead reduction
-- **Code-flow → business logic** — LangChain app that converts code diagrams to logic, cutting analysis time by ~50%
-- **Figma → React pipeline** — Claude + GPT + MCP + Playwright → 80%+ design system compliance
-- **LLM evals & monitoring** — LangSmith tracing, LLM judge for faithfulness/relevance, latency/cost tracking
-- **Production deployment** — Containerised FastAPI on Azure with retries, backoff, structured output validation
-- **Trade surveillance** (BFSI) — KDB+/q for tick data, FCA/MAR/DFSA/CBUAE framework compliance
+---
 
-## Domain experience
+### 📡 Tech Radar
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/domains-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/domains-light.svg">
-  <img alt="Healthcare, BFSI / Capital Markets, Aviation" src="assets/domains-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/techradar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/techradar-light.svg">
+  <img alt="Technology radar" src="assets/techradar-dark.svg" width="100%">
 </picture>
 
-## Selected projects
+<details>
+<summary><b>Full tech stack</b></summary>
+<br>
 
-<a href="https://github.com/mohd98zaid/RepoPilot">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-0-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-0-light.svg">
-  <img alt="RepoPilot" src="assets/project-0-dark.svg" width="100%">
-</picture>
-</a>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=google&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Pinecone-000?style=flat-square" alt="Pinecone"/>
+  <img src="https://img.shields.io/badge/CrewAI-000?style=flat-square" alt="CrewAI"/>
+  <img src="https://img.shields.io/badge/MCP-000?style=flat-square" alt="MCP"/>
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace"/>
+</p>
+</details>
 
-<a href="https://github.com/mohd98zaid/DataHunt-Agent">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg">
-  <img alt="DataHunt Agent" src="assets/project-1-dark.svg" width="100%">
-</picture>
-</a>
+---
 
-<a href="https://github.com/mohd98zaid/QuantDSS">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg">
-  <img alt="QuantDSS" src="assets/project-2-dark.svg" width="100%">
-</picture>
-</a>
-
-<a href="https://github.com/mohd98zaid/FileForge">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg">
-  <img alt="FileForge" src="assets/project-3-dark.svg" width="100%">
-</picture>
-</a>
-
-<a href="#">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg">
-  <img alt="Figma → React Pipeline" src="assets/project-4-dark.svg" width="100%">
-</picture>
-</a>
-
-<a href="#">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-5-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-5-light.svg">
-  <img alt="LangGraph PR Review" src="assets/project-5-dark.svg" width="100%">
-</picture>
-</a>
-
-## Architecture philosophy
+### 🏗️ Architecture
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg">
-  <img alt="Reference multi-agent architecture with LLM judge, RAG, MCP, and policy gates" src="assets/architecture-dark.svg" width="100%">
+  <img alt="Multi-agent architecture reference design" src="assets/architecture-dark.svg" width="100%">
 </picture>
 
-## Technology ecosystem
+---
 
-| Layer | Technologies |
-|---|---|
-| **LLMs & APIs** | OpenAI, Claude (Anthropic), Gemini, Azure OpenAI, AWS Bedrock, Microsoft Foundry |
-| **Agentic & Orchestration** | LangGraph, LangChain, LangSmith, CrewAI, AutoGen, MCP |
-| **RAG & Vector DBs** | FAISS, Chroma, Pinecone, OpenAI Embeddings, Azure AI Search |
-| **LLM Evaluation** | LLM judge pipelines, RAG quality eval, hallucination checks, LangSmith tracing |
-| **Cloud & MLOps** | Azure AI, AWS SageMaker, GCP, Docker, Kubernetes, Terraform, Argo CD |
-| **Backend & Data** | Python, FastAPI, PostgreSQL, TimescaleDB, Redis, KDB+/q, Kafka |
-| **Microsoft** | Copilot Studio, Power Automate, Power BI |
-| **Fine-tuning** | QLoRA, LoRA (Llama, Mistral), Hugging Face Transformers |
+### 📈 GitHub Stats
 
-## Certifications
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mohd98zaid&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3&ring_color=58a6ff" height="170" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohd98zaid&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3" height="170" alt="Top Languages"/>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/certifications-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/certifications-light.svg">
-  <img alt="Certifications — LangChain, ChatGPT, AWS GenAI, Azure AI, KX" src="assets/certifications-dark.svg" width="100%">
-</picture>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=mohd98zaid&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=E6EDF3" alt="GitHub Streak"/>
+</p>
 
-## Engineering activity
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohd98zaid&theme=github-compact&hide_border=true&bg_color=0d1117&color=e6edf3&line=58a6ff&point=3fb950&area=true&area_color=58a6ff" width="100%" alt="Contribution Graph"/>
+</p>
+
+---
+
+### 🔥 Live Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/analytics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/analytics-light.svg">
-  <img alt="Public repository analytics and primary languages" src="assets/analytics-dark.svg" width="100%">
+  <img alt="Engineering activity" src="assets/analytics-dark.svg" width="100%">
 </picture>
-
-[Contribution activity](https://github.com/mohd98zaid#year-list-container)
-
-## Education
-
-🎓 **B.Tech, Computer Science & Engineering** — Dr. APJ Abdul Kalam Technical University, Lucknow (2015–2019)
 
 ---
 
-> **Engineering intelligence. Delivering impact.**
->
-> Open to relocation, remote and hybrid roles.
-</Content>
-</invoke>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mohd98zaid&color=58a6ff&style=flat-square&label=Profile+Views" alt="Profile Views"/>
+</p>
+
+<p align="center"><sub>Engineering intelligence. Delivering impact. · Open to relocation, remote & hybrid roles.</sub></p>
