@@ -21,7 +21,7 @@ THEMES = {
 }
 
 PROJECTS = [
-    ('RepoPilot', 'AI Dev Environment', 'LangGraph · Tree-sitter · SQLite FTS5', 'https://github.com/mohd98zaid/RepoPilot'),
+    ('RepoPilot', 'AI Dev Environment', 'LangGraph · Tree-sitter · SQLite FTS5', 'https://github.com/mohd98zaid/RepoPilot---AI-Developer-OS'),
     ('DataHunt Agent', 'Multi-Agent Research', 'Verification · Intent routing · SSRF blocking', 'https://github.com/mohd98zaid/DataHunt-Agent'),
     ('QuantDSS', 'Trading Decision System', 'Signal pipeline · Risk engine · Chaos-tested', 'https://github.com/mohd98zaid/QuantDSS'),
     ('FileForge', 'Browser-Native Toolkit', '185+ tools · WASM · ONNX · Zero upload', 'https://github.com/mohd98zaid/FileForge'),
